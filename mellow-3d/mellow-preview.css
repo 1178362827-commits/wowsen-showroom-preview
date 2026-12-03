@@ -1,0 +1,29 @@
+#load .loading-message {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  gap: 12px;
+  width: min(92%, 320px);
+  padding: 20px;
+  border-radius: 10px;
+  background: #1c312bee;
+  text-align: center;
+}
+#load .loading-message #load-text {
+  padding: 0;
+  background: transparent;
+}
+#load .loading-gallery {
+  display: inline-flex;
+  align-items: center;
+  gap: .5em;
+  min-height: 44px;
+  padding: 0 15px;
+  border-radius: 24px;
+  color: #203631;
+  background: #f7f7f2;
+  font-size: 14px;
+  text-decoration: none;
+}
+#load .loading-gallery:focus-visible { outline: 2px solid white; outline-offset: 4px; }
+#load.done { visibility: hidden; }

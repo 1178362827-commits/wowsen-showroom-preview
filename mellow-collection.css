@@ -1,0 +1,9 @@
+.collection-card.v42-mellow-card .collection-image img,
+.v42-six-grid .v42-mellow-card > a > img {
+  object-fit: cover;
+  object-position: center;
+}
+
+.v42-six-grid .v42-mellow-card > a > img {
+  height: auto;
+}
