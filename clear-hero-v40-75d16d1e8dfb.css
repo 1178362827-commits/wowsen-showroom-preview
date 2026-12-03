@@ -1,0 +1,57 @@
+/* Product photographs remain flat, uncropped by the viewport and independent of the depth scene. */
+.cinema-stage .cinema-copy,.cinema-stage[data-scene="1917"] .cinema-copy,.cinema-stage[data-scene="fantasy"] .cinema-copy{top:24%;left:6%;right:auto;width:34%;z-index:6}
+.cinema-stage .cinema-copy h1,.cinema-stage[data-scene="1917"] h1,.cinema-stage[data-scene="fantasy"] h1{font-size:clamp(66px,7vw,118px)!important}
+.cinema-stage .cinema-subtitle,.cinema-stage[data-scene="1917"] .cinema-subtitle,.cinema-stage[data-scene="fantasy"] .cinema-subtitle{font-size:clamp(22px,2.35vw,40px);line-height:1.4}
+.cinema-stage .cinema-shade{background:linear-gradient(90deg,rgba(5,14,10,.64),rgba(5,14,10,.05) 75%),linear-gradient(0deg,rgba(5,14,10,.7),transparent 25%)}
+.cinema-stage .journey-next{right:auto;left:6%;top:auto;bottom:24%;font-size:10px}
+.cinema-stage .journey-next:before{display:none}
+.clear-gallery{position:absolute;z-index:5;right:5%;top:8%;width:min(49%,1150px);height:min(75%,42vw,850px);opacity:var(--copy-opacity,1);pointer-events:none}
+.clear-set{position:absolute;inset:0;display:none;grid-template-columns:1fr 1fr;grid-template-rows:minmax(0,3fr) minmax(0,1fr);gap:16px 20px;align-items:stretch}
+.cinema-stage[data-scene="wood"] [data-clear-set="wood"],.cinema-stage[data-scene="1917"] [data-clear-set="1917"],.cinema-stage[data-scene="fantasy"] [data-clear-set="fantasy"]{display:grid}
+.clear-photo{margin:0;position:relative;min-width:0;min-height:0;box-shadow:0 18px 48px #0004;background:#b7b7b3;border:1px solid #ffffff5c;overflow:hidden;border-radius:2px}
+.clear-photo button[data-clear-open]{display:block;width:100%;height:100%;padding:0;cursor:zoom-in;pointer-events:auto;background:transparent;border:0}
+.clear-photo img{display:block;width:100%;height:100%;object-fit:contain;transform:none!important;filter:none!important;transition:none!important}
+.clear-photo figcaption{position:absolute;bottom:0;left:0;right:0;padding:18px 14px 10px;background:linear-gradient(transparent,#0009);color:#fff;font-size:9px;letter-spacing:.1em;pointer-events:none;display:flex;justify-content:space-between;align-items:center}
+.clear-photo figcaption span:last-child{font-size:16px;line-height:1}
+.clear-photo-main{grid-column:1 / -1;margin-left:6%;background:#b3b4b3}
+.clear-photo-main img{object-fit:contain}
+.clear-photo-rear{margin-right:2%;margin-top:0}
+.clear-photo-inside{margin-left:2%;margin-top:0}
+.clear-photo-rear img,.clear-photo-inside img{object-fit:cover}
+[data-clear-set="wood"] .clear-photo-rear img{object-fit:contain;background:#aaa}
+.clear-angles{display:flex;gap:0;position:absolute;top:10px;left:12px;pointer-events:auto;border:1px solid #ffffff55;background:#142119c9;border-radius:2px;overflow:hidden}
+.clear-angles button{padding:7px 11px;color:#ffffffb0;font-size:10px;cursor:pointer;border:0;background:transparent;letter-spacing:.05em}
+.clear-angles button[aria-pressed="true"]{color:#172219;background:#f3f1e9}
+.clear-angles button:focus-visible,.clear-photo button:focus-visible{outline:2px solid #f6e7bb;outline-offset:-3px}
+.clear-set[data-clear-set="1917"] .clear-photo-main{background:#101817}
+.clear-set[data-clear-set="1917"] .clear-photo-main img{object-fit:contain}
+.clear-set[data-clear-set="fantasy"] .clear-photo-main{background:#babcb9}
+.clear-set[data-clear-set="fantasy"] .clear-photo-rear img{object-fit:contain;background:#a6aaa4}
+.clear-viewer{width:min(94vw,1800px);height:min(90vh,1250px);max-width:none;max-height:none;padding:0;border:1px solid #ffffff40;background:#101714;color:#f8f6ef;box-shadow:0 40px 120px #0008;border-radius:3px}
+.clear-viewer::backdrop{background:#07110eeb}
+.clear-photo-open{overflow:hidden}
+.clear-viewer[open]{display:flex;flex-direction:column}
+.clear-viewer header{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:15px 22px;border-bottom:1px solid #ffffff24}
+.clear-viewer p{font-size:12px;letter-spacing:.08em;margin:0}
+.clear-viewer [data-clear-close]{border:0;background:transparent;color:#fff;padding:6px 12px;font-size:26px;cursor:pointer}
+.clear-viewer .clear-viewer-image{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;padding:15px;overflow:auto}
+.clear-viewer img{display:block;max-width:100%;max-height:100%;object-fit:contain;width:auto;height:auto}
+@media(min-width:2000px){.clear-gallery{right:7%;top:12%;height:min(72%,42vw,850px)}.clear-set{gap:26px 30px}.clear-photo figcaption{font-size:14px;padding:26px 22px 16px}.clear-angles{left:20px;top:18px}.clear-angles button{font-size:14px;padding:11px 18px}}
+@media(min-width:701px) and (max-height:650px){.clear-gallery{top:11%;height:70%}.clear-set{gap:12px}.cinema-stage .cinema-copy,.cinema-stage[data-scene="1917"] .cinema-copy,.cinema-stage[data-scene="fantasy"] .cinema-copy{top:17%}.cinema-stage .journey-next{bottom:23%;font-size:9px}}
+@media(max-width:700px){
+ .cinema-stage .cinema-copy,.cinema-stage[data-scene="1917"] .cinema-copy,.cinema-stage[data-scene="fantasy"] .cinema-copy{top:8%!important;bottom:auto!important;width:86%;left:7%;right:7%}
+ .cinema-stage .cinema-copy h1,.cinema-stage[data-scene="1917"] h1,.cinema-stage[data-scene="fantasy"] h1{font-size:54px!important;margin:12px 0 10px}
+ .cinema-stage .cinema-subtitle,.cinema-stage[data-scene="1917"] .cinema-subtitle,.cinema-stage[data-scene="fantasy"] .cinema-subtitle{font-size:22px;line-height:1.3;margin-top:8px}
+ .cinema-stage .cinema-copy>p:last-of-type{display:none}
+ .cinema-discover{margin-top:10px;padding-bottom:6px}
+ .clear-gallery{top:35%;right:5%;width:90%;height:49%}
+ .clear-set{gap:10px 12px;grid-template-rows:minmax(0,2.2fr) minmax(0,1fr)}
+ .clear-photo-main{margin-left:4%}.clear-photo-rear{margin-right:0}.clear-photo-inside{margin-left:0}
+ .clear-photo figcaption{font-size:8px;padding:14px 9px 7px}
+ .clear-angles{top:7px;left:8px}.clear-angles button{padding:5px 8px;font-size:8px}
+ .cinema-topline{top:3%;font-size:7px}.cinema-stage .journey-next{display:none}
+ .cinema-bottom{bottom:22px}.cinema-scroll{display:none!important}
+ .clear-viewer{width:96vw;height:86dvh}.clear-viewer header{padding:8px 12px}.clear-viewer .clear-viewer-image{padding:5px}
+}
+@media(max-width:700px) and (max-height:700px){.cinema-stage .cinema-copy,.cinema-stage[data-scene="1917"] .cinema-copy,.cinema-stage[data-scene="fantasy"] .cinema-copy{top:7%!important}.cinema-stage .cinema-copy h1,.cinema-stage[data-scene="1917"] h1,.cinema-stage[data-scene="fantasy"] h1{font-size:42px!important}.cinema-stage .cinema-subtitle,.cinema-stage[data-scene="1917"] .cinema-subtitle,.cinema-stage[data-scene="fantasy"] .cinema-subtitle{font-size:18px}.clear-gallery{top:35%;height:48%}.clear-photo figcaption{font-size:7px}}
+@media(prefers-reduced-motion:reduce){.clear-gallery{opacity:1!important}}

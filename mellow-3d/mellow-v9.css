@@ -1,0 +1,104 @@
+.roof-toolbar,
+.roof-selection,
+.roof-actions,
+.roof-states {
+  display: flex;
+  align-items: center;
+}
+
+.roof-toolbar {
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  margin: 0 0 12px;
+  padding: 7px 10px 7px 14px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #eeefe7;
+}
+
+.roof-selection,
+.roof-actions { gap: 10px; }
+.roof-label { font-size: 13px; font-weight: 600; white-space: nowrap; }
+.roof-note { font-size: 12px; color: #647066; white-space: nowrap; }
+
+.roof-states {
+  gap: 4px;
+  border: 1px solid #d9dfd4;
+  border-radius: 7px;
+  padding: 3px;
+  background: #f7f7f1;
+}
+
+.roof-states button,
+.roof-actions button {
+  min-height: 44px;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  padding: 6px 13px;
+  background: transparent;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.roof-states button[aria-pressed='true'] {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: #fff;
+}
+
+.roof-states button[aria-pressed='false']:hover,
+.roof-actions button:not(:disabled):hover { background: #dee8df; }
+.roof-actions button:disabled { opacity: .45; cursor: default; }
+.roof-cabin-link[hidden] { display: none; }
+#roof-compare { border-color: #bccabe; background: #fffff8; }
+
+#roof-comparison { width: min(1400px, 96vw); max-height: 90svh; }
+.roof-dialog-heading {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 14px;
+}
+.roof-dialog-heading h2 { margin: 0; font-size: 24px; font-weight: 600; }
+.roof-dialog-heading p { margin: 4px 0 0; text-align: left; }
+.roof-dialog-heading button {
+  min-height: 44px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: transparent;
+  padding: 6px 14px;
+  white-space: nowrap;
+}
+
+.roof-frames {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 12px;
+}
+.roof-frames figure {
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: #eff0ea;
+}
+.roof-frames figcaption { padding: 8px 10px; font-size: 13px; font-weight: 600; }
+.roof-frames canvas { display: block; width: 100%; height: auto; }
+
+@media (max-width: 700px) {
+  .roof-toolbar { padding: 6px 8px; gap: 4px 8px; }
+  .roof-selection,.roof-actions { gap: 6px; }
+  .roof-states button,.roof-actions button { padding-inline: 9px; }
+  .roof-note { display: none; }
+  #interior-views button { padding-inline: 5px; }
+  .roof-frames { gap: 7px; }
+  .roof-frames figcaption { padding: 6px 7px; }
+}
+
+.ref-options { flex-wrap: wrap; gap: 12px 20px; }
+
+.roof-comparison-loading { display: none; padding: 18px 0; color: #607064; }
+#roof-comparison[aria-busy="true"] .roof-comparison-loading { display: block; }
+#roof-comparison[aria-busy="true"] .roof-frames { visibility: hidden; }

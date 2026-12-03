@@ -1,0 +1,7 @@
+/* Append after V37 cinematic CSS. No photo filter, geometry, or transform override. */
+.cinema-stage[data-dream="ready"] .journey-depth{pointer-events:none;touch-action:pan-y}
+.dream-v39-perimeter{position:absolute;inset:0;z-index:1;pointer-events:none;opacity:var(--dream-intensity,.12);background:radial-gradient(ellipse at 50% 50%,transparent 69%,rgba(222,207,172,.075) 100%)}
+.cinema-stage[data-dream-motion="idle"] .dream-v39-perimeter,
+.cinema-stage[data-dream-motion="paused"] .dream-v39-perimeter{will-change:auto}
+@media(max-width:700px){.dream-v39-perimeter{background:radial-gradient(ellipse at 50% 50%,transparent 76%,rgba(222,207,172,.04) 100%)}}
+@media(prefers-reduced-motion:reduce){.dream-v39-perimeter{display:none}}

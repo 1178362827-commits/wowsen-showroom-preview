@@ -1,0 +1,11 @@
+.cinema-stage[data-scene="mellow"] [data-clear-set="mellow"]{display:grid}
+.cinema-stage[data-scene="mellow"] #cinema-heading{letter-spacing:-.055em}
+.clear-set[data-clear-set="mellow"] .clear-photo{background:#14211e}
+.clear-set[data-clear-set="mellow"] .clear-photo-rear img{object-position:50% 43%}
+@media(max-width:700px){
+ .cinema-models{gap:clamp(8px,3vw,21px)}
+ .cinema-models button{min-height:44px;white-space:nowrap}
+}
+@media(max-width:650px){
+ body:has(.cinema-stage[data-hero-controls-visible="true"]) .v42-rail{visibility:hidden}
+}

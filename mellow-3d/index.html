@@ -1,0 +1,71 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#142c2e"><title>MELLOW · 三维探索 | WOWSEN</title><link rel="stylesheet" href="mellow.css?v=mellow-v8c-20261130-2"><link rel="stylesheet" href="mellow-v9.css?v=20261201c"><link rel="stylesheet" href="mellow-v10.css?v=20261201"><link rel="stylesheet" href="mellow-v11.css?v=20261201"><meta name="robots" content="noindex,nofollow"></head><body>
+<header><a class="brand" href="/wowsen-showroom-preview/">WOWSEN<span>沃森威尔</span></a><span class="section-name">车辆空间 · MELLOW</span><a class="back" href="/wowsen-showroom-preview/#collection">返回车系</a></header>
+<main><div class="intro"><div><span class="eyebrow">MELLOW / CAMPING VAN</span><h1>自在，近在眼前。</h1></div><p>蓝白之间，展开一方自己的空间。</p></div>
+<div class="experience-nav" aria-label="三维视角">
+  <div class="view-modes" role="group" aria-label="车内外切换">
+    <button type="button" data-mode="exterior" aria-pressed="true">车外</button>
+    <button type="button" data-mode="interior" aria-pressed="false">车内 <span aria-hidden="true">↗</span></button>
+  </div>
+  <div class="views view-group" id="exterior-views" role="group" aria-label="车外视角">
+    <button type="button" data-view="quarter" aria-pressed="true">前侧</button>
+    <button type="button" data-view="front" aria-pressed="false">车头</button>
+    <button type="button" data-view="side" aria-pressed="false">右侧</button>
+    <button type="button" data-view="driver-side" aria-pressed="false">左侧</button>
+    <button type="button" data-view="rear" aria-pressed="false">车尾</button>
+  </div>
+  <div class="views view-group" id="interior-views" role="group" aria-label="车内视角" hidden>
+    <button type="button" data-cabin="interior" aria-pressed="true">全景</button>
+    <button type="button" data-cabin="seats" aria-pressed="false">沙发</button>
+    <button type="button" data-cabin="travel" aria-pressed="false">双人座</button>
+    <button type="button" data-cabin="counter" aria-pressed="false">右侧桌柜</button>
+    <button type="button" data-cabin="roof" aria-pressed="false">顶棚</button>
+    <button type="button" id="cabin-light" aria-pressed="true">车内灯</button>
+  </div>
+</div>
+<div class="roof-toolbar" aria-label="车顶状态比较">
+  <div class="roof-selection">
+    <span class="roof-label" id="roof-label">升顶对比</span>
+    <div class="roof-states" role="group" aria-labelledby="roof-label" aria-describedby="roof-note">
+      <button type="button" data-roof="closed" aria-pressed="true" aria-controls="model">未升顶</button>
+      <button type="button" data-roof="raised" aria-pressed="false" aria-controls="model">已升顶</button>
+    </div>
+    <span class="roof-note" id="roof-note">同一机位切换</span>
+  </div>
+  <div class="roof-actions">
+    <button type="button" id="roof-exterior" aria-controls="model">车外看升顶 <span aria-hidden="true">↗</span></button>
+    <button type="button" class="roof-cabin-link" id="roof-cabin">车内看升顶 <span aria-hidden="true">↗</span></button>
+    <button type="button" id="roof-compare" aria-haspopup="dialog" disabled>并排对比</button>
+  </div>
+</div>
+<section class="showroom" aria-label="Mellow 三维展厅"><div id="model" aria-label="拖动旋转车辆，双指缩放"><div id="load"><img src="real-front.jpg" alt="Mellow实车"><span id="load-text">正在载入 MELLOW 三维空间…</span></div></div>
+<div id="part-hotspots" role="group" aria-label="车辆互动热点"></div>
+<div class="stage-title"><strong>MELLOW</strong><span id="view-label">整车外观</span></div>
+<div class="env" aria-label="展示环境"><button data-env="camp" aria-pressed="true">林间</button><button data-env="studio" aria-pressed="false">展厅</button></div>
+<div class="stage-hint" id="hint" aria-live="polite">拖动环绕 · 滚动缩放</div>
+<div class="zoom"><button id="zoom-out" aria-label="缩小">−</button><button id="reset">复位</button><button id="zoom-in" aria-label="放大">＋</button></div>
+<button type="button" class="enter" id="interior"><span>走进车内</span><small>三维环顾</small><b aria-hidden="true">↗</b></button>
+</section>
+<div class="control-bar"><span class="control-label" aria-hidden="true">车门与车内功能</span><div class="parts" role="group" aria-label="车门与车内功能"><button data-part="driver" aria-pressed="false">主驾门 <b>＋</b></button><button data-part="passenger" aria-pressed="false">副驾门 <b>＋</b></button><button data-part="slide" aria-pressed="false">侧滑门 <b>＋</b></button><button data-part="rear" aria-pressed="false">尾门 <b>＋</b></button><button data-part="tray" aria-pressed="false">尾门折叠台 <b>＋</b></button><button data-part="sofa" aria-pressed="false"><span>拓展沙发</span> <b>＋</b></button></div></div>
+<div class="footer-line"><span id="model-state" aria-live="polite">根据实车照片重建 · 三维预览</span><button id="reference">查看实车参考</button><button id="auto" aria-pressed="false">自动环绕</button></div>
+</main><dialog id="refs"><button id="close-ref" aria-label="关闭实拍参考">关闭</button><img id="ref-photo" src="real-front.jpg" alt="Mellow 原始实拍参考"><div class="ref-options"><button data-ref="front">外观实拍</button><button data-ref="rear">尾门看车内</button><button data-ref="slide">侧滑门实拍</button><button data-ref="roof-raised">已升顶外观</button><button data-ref="roof-inside">已升顶车内</button></div><p>车内布局取自尾门实拍。沙发展开对照实车的收起与铺平画面，过渡动作作示意。</p></dialog>
+<dialog id="roof-comparison" aria-labelledby="roof-comparison-title">
+  <div class="roof-dialog-heading">
+    <div>
+      <h2 id="roof-comparison-title">升顶前后</h2>
+      <p>同一台 Mellow，视角和环境一致。</p>
+    </div>
+    <form method="dialog"><button type="submit" id="close-roof-comparison" autofocus>关闭</button></form>
+  </div>
+  <p class="roof-comparison-loading" role="status">正在生成对比画面…</p>
+  <div class="roof-frames">
+    <figure>
+      <figcaption>未升顶</figcaption>
+      <canvas id="roof-frame-closed" role="img" aria-label="Mellow 未升顶，当前机位"></canvas>
+    </figure>
+    <figure>
+      <figcaption>已升顶</figcaption>
+      <canvas id="roof-frame-raised" role="img" aria-label="Mellow 已升顶，当前机位"></canvas>
+    </figure>
+  </div>
+</dialog>
+<script type="module" src="mellow-v13.js?v=20261202.4"></script></body></html>

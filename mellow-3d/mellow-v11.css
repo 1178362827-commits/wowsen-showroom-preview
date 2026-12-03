@@ -1,0 +1,38 @@
+#part-hotspots { position: absolute; inset: 0; pointer-events: none; }
+.part-hotspot {
+  position: absolute;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 36px;
+  padding: 4px 11px 4px 5px;
+  border: 1px solid #f5f4ebc9;
+  border-radius: 24px;
+  background: #203631eb;
+  color: #fffaf0;
+  white-space: nowrap;
+  transform: translate(-50%, -50%);
+  pointer-events: auto;
+  box-shadow: 0 2px 8px #1116;
+  font-size: 12px;
+  line-height: 1;
+}
+.part-hotspot[hidden] { display: none; }
+.part-hotspot:hover, .part-hotspot:focus-visible { background: #354f47; }
+.part-hotspot-mark {
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #f4f0e2;
+  color: #203631;
+  font-size: 15px;
+}
+.part-hotspot[aria-pressed="true"] .part-hotspot-mark { background: #e8dbba; }
+.part-hotspot:focus-visible { outline-offset: 2px; }
+.ref-options { flex-wrap: wrap; row-gap: 8px; }
+@media (max-width: 700px) {
+  .part-hotspot { min-height: 40px; padding-inline: 4px 7px; gap: 3px; font-size: 11px; }
+  .part-hotspot-mark { width: 18px; height: 18px; }
+}
