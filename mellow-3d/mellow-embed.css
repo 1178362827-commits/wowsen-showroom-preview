@@ -1,0 +1,9 @@
+.is-embedded body { background: transparent; }
+.is-embedded body > header,
+.is-embedded main > .intro { display: none; }
+.is-embedded main { max-width: none; padding: 0 0 8px; }
+.is-embedded .showroom { height: clamp(420px, 55vw, 700px); min-height: 0; }
+
+@media (max-width: 700px) {
+  .is-embedded .showroom { height: clamp(400px, 106vw, 500px); }
+}
