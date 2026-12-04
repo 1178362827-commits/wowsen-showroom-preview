@@ -1,0 +1,101 @@
+/* V56: editorial photo explorer; image files and vehicle proportions are unchanged. */
+.v52-model-picker{display:flex;gap:clamp(18px,3vw,44px);margin:0 0 36px;padding:0;border:0;border-bottom:1px solid #ccd2c8;background:transparent;overflow-x:auto;scrollbar-width:thin}
+.v52-model-picker button,.v52-categories button,.v52-views button{font:inherit;color:#737d71;background:transparent;border:0;cursor:pointer;transition:color .2s,border-color .2s}
+.v52-model-picker button{flex:0 0 auto;padding:17px 0;border-bottom:2px solid transparent;border-radius:0;font-size:14px;white-space:nowrap}
+.v52-model-picker button[aria-pressed=true]{border-bottom-color:#2d4233;color:#24362b}
+#v52-original[hidden],.v52-explorer[hidden],.product-nav .v52-original-nav[hidden],.product-nav .v52-context-nav[hidden]{display:none!important}
+.v52-explorer{padding:0;border:0;border-radius:0;background:transparent;min-width:0}
+.v52-explorer-heading{display:flex;justify-content:space-between;gap:24px;align-items:flex-end;margin:0 0 28px}
+.v52-explorer-heading .eyebrow{font-size:10px;margin:0 0 12px;letter-spacing:.2em;color:#7b8579}
+.v52-explorer-heading h3{font-size:clamp(27px,3.1vw,42px);font-weight:500;letter-spacing:-.045em;margin:0;color:#26362c;line-height:1.2}
+.v52-categories{display:flex;gap:26px;flex-shrink:0}
+.v52-categories button{padding:12px 0;font-size:13px;border-radius:0;border-bottom:1px solid transparent}
+.v52-categories button[aria-pressed=true]{border-bottom-color:#3b523f;color:#25372b}
+.v56-gallery-layout{display:grid;grid-template-columns:minmax(0,1fr) clamp(200px,20vw,280px);gap:clamp(24px,3.6vw,56px);align-items:start}
+.v56-picture-column{min-width:0}
+.v52-stage{position:relative;width:100%;aspect-ratio:var(--photo-ratio,1.333333);max-height:640px;min-width:0;overflow:hidden;touch-action:pan-y;background:transparent;border-radius:3px}
+.v52-open{position:relative;display:flex;align-items:center;justify-content:center;padding:0;width:100%;height:100%;border:0;background:transparent;cursor:zoom-in}
+.v52-open img{display:block;width:100%;height:100%;object-fit:contain;image-rendering:auto}
+.v52-open span{position:absolute;right:12px;bottom:12px;display:grid;place-items:center;width:34px;height:34px;background:#f5f6eee8;border:0;border-radius:0;color:#314234;font-size:19px;opacity:0;transition:opacity .2s}
+.v52-open:hover span,.v52-open:focus-visible span{opacity:1}
+.v56-image-footer{display:flex;justify-content:space-between;align-items:baseline;gap:20px;margin-top:14px}
+.v52-credit{color:#7b8577;font-size:10px;margin:0;line-height:1.7;letter-spacing:.02em}
+.v56-enlarge{font:inherit;font-size:11px;color:#405441;border:0;background:none;white-space:nowrap;padding:4px 0;cursor:zoom-in}
+.v56-photo-index{min-width:0;padding-right:12px;border-top:1px solid #aab4a6;padding-top:20px}
+.v52-caption{color:#2b3b2f}
+.v56-counter{display:flex;align-items:baseline;gap:10px;font-variant-numeric:tabular-nums;font-family:Arial,sans-serif;letter-spacing:-.04em}
+.v56-counter b{font-size:42px;line-height:1;font-weight:400}.v56-counter>span{font-size:12px;letter-spacing:.04em;color:#8a9486}
+.v52-caption p{font-size:16px;line-height:1.5;font-weight:500;margin:15px 0 0}
+.v56-description{font-size:12px;line-height:1.9;color:#7b8577;margin:10px 0 26px}
+.v52-views{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px;padding:0;border:0}
+.v52-views button{padding:0 0 8px;min-width:0;text-align:left;border-bottom:1px solid transparent;border-radius:0;font-size:10px;line-height:1.5}
+.v52-views button img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;background:#e7e9e2;opacity:.65;transition:opacity .2s}
+.v52-views button span{display:block;margin-top:7px;overflow-wrap:anywhere}
+.v52-views button:hover,.v52-views button[aria-pressed=true]{color:#24392c}
+.v52-views button:hover img,.v52-views button[aria-pressed=true] img{opacity:1}
+.v52-views button[aria-pressed=true]{border-bottom-color:#3b513d}
+.v56-navigation{display:flex;align-items:center;justify-content:space-between;gap:14px;border-top:1px solid #d5dbd0;margin-top:24px;padding-top:12px}
+.v56-navigation>span{font-size:10px;letter-spacing:.1em;color:#8a9486}
+.v52-arrow{border:0;background:transparent;color:#334b37;border-radius:0;width:36px;height:36px;font-size:22px;cursor:pointer;padding:0;transition:background .2s}
+.v52-arrow:hover{background:#e4e8df}
+.v56-detail{display:flex;align-items:center;justify-content:space-between;border-top:1px solid #d5dbd0;margin-top:12px;padding:18px 0 0;text-decoration:none;color:#405441;font-size:12px}
+.v52-photo-dialog{width:min(1440px,96vw);height:94dvh;max-height:94dvh;padding:0;border:1px solid #ccd2c4;background:#f1f3ed;color:#263a2a;border-radius:18px;overflow:hidden}
+.v52-photo-dialog::backdrop{background:#142019b8;backdrop-filter:blur(8px)}
+.v52-photo-dialog[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+.v52-photo-dialog header,.v52-photo-dialog footer{display:flex;align-items:center;gap:16px;padding:16px 22px}
+.v52-photo-dialog header{justify-content:space-between;border-bottom:1px solid #d3d9cb}
+.v52-photo-dialog header p{font-size:14px;margin:0}
+.v52-photo-dialog button{font:inherit;cursor:pointer;background:transparent;border:1px solid #c9d1c2;border-radius:24px;color:inherit;min-height:40px;padding:8px 16px}
+.v52-photo-dialog footer{justify-content:center;border-top:1px solid #d3d9cb;font-size:13px;flex-wrap:wrap}
+.v52-photo-scroll{display:flex;align-items:center;justify-content:center;overflow:auto;background:#e4e6e0;min-height:0;overscroll-behavior:contain}
+.v52-photo-scroll img{max-width:100%;max-height:100%;object-fit:contain;flex-shrink:0}
+.v52-photo-dialog.is-native .v52-photo-scroll{display:block}
+.v52-photo-dialog.is-native img{display:block;max-width:none;max-height:none;width:auto;height:auto}
+.v52-model-picker button:focus-visible,.v52-explorer button:focus-visible,.v52-photo-dialog button:focus-visible{outline:2px solid #456946;outline-offset:3px}
+.v52-explore-link{margin-top:14px;display:inline-flex;align-items:center;gap:12px;color:#3a543f;text-decoration:none;border-bottom:1px solid #aebca7;padding-bottom:9px}
+
+@media(min-width:1600px){.v56-gallery-layout{grid-template-columns:minmax(0,1fr) 280px}.v52-stage{max-height:680px}}
+@media(max-width:800px){.v52-model-picker{gap:24px;margin-bottom:26px}.v52-model-picker button{font-size:12px;padding:14px 0}.v52-explorer-heading{margin-bottom:22px;align-items:flex-start;gap:16px;flex-direction:column}.v52-explorer-heading .eyebrow{font-size:9px;margin-bottom:9px}.v52-categories{gap:24px}.v52-categories button{font-size:12px;padding:8px 0}.v56-gallery-layout{display:block}.v52-stage{max-height:65svh}.v56-image-footer{margin-top:10px;gap:12px}.v52-credit{font-size:9px}.v56-enlarge{font-size:10px}.v56-photo-index{border:0;padding-top:20px}.v52-caption{display:flex;align-items:baseline;gap:20px}.v56-counter b{font-size:28px}.v56-counter>span{font-size:10px}.v52-caption p{font-size:14px;margin:0}.v56-description{display:none}.v52-views{display:flex;gap:14px;overflow-x:auto;scrollbar-width:thin;padding:18px 0 4px}.v52-views button{flex:0 0 94px;font-size:10px}.v56-navigation{margin-top:14px;padding-top:8px}.v56-detail{margin-top:8px;padding-top:16px}.v52-photo-dialog header,.v52-photo-dialog footer{padding:12px;gap:10px}.v52-photo-dialog header p{font-size:12px}.v52-photo-dialog button{font-size:12px;padding:6px 12px}.v52-photo-dialog{width:96vw;border-radius:8px}}
+@media(prefers-reduced-motion:reduce){.v52-model-picker button,.v52-categories button,.v52-views button,.v52-views button img,.v52-open span,.v52-arrow{transition:none}}
+
+/* V57: unified editorial stage for every non-3D vehicle gallery.
+   Source photos remain untouched; the frame normalizes presentation only. */
+.v52-explorer{--gallery-surface:#e9ece5;--gallery-edge:#d4dad0}
+.v52-explorer[data-model="1917"]{--gallery-surface:#e4e9e4;--gallery-edge:#c8d2c8}
+.v52-explorer[data-model="fantasy"]{--gallery-surface:#eee9e3;--gallery-edge:#ddd2c6}
+.v52-explorer[data-model="black-warrior"]{--gallery-surface:#dfe3df;--gallery-edge:#c6cec7}
+.v52-explorer[data-model="retail"]{--gallery-surface:#e8e8e2;--gallery-edge:#d2d3c9}
+.v52-explorer[data-model="pet-transport"]{--gallery-surface:#e9ece7;--gallery-edge:#d3d9d0}
+.v56-gallery-layout{align-items:stretch}
+.v52-stage{height:clamp(380px,38vw,620px);aspect-ratio:auto;display:flex;align-items:center;justify-content:center;background:var(--gallery-surface);border:1px solid var(--gallery-edge);border-radius:2px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.35)}
+.v52-open{width:100%;height:100%}
+.v52-open img{width:auto;height:auto;max-width:100%;max-height:100%;object-fit:contain}
+.v52-views button img{background:var(--gallery-surface);border:1px solid var(--gallery-edge);padding:6px;box-sizing:border-box}
+.v52-views button[aria-pressed=true] img{box-shadow:inset 0 0 0 1px rgba(45,66,51,.18)}
+@media(max-width:800px){.v52-stage{height:clamp(270px,92vw,420px);max-height:none}.v52-open img{max-width:100%;max-height:100%}}
+
+#mellow-showroom[hidden]{display:none!important}
+#mellow-showroom iframe{
+  display:block;
+  width:100%;
+  height:880px;
+  border:0;
+}
+
+.v52-dimensions:not([hidden]){margin:0 0 24px;padding:14px 0;border-bottom:1px solid #ccd2c8;color:#233830}
+.v52-dimensions dl{display:flex;flex-wrap:wrap;gap:12px 28px;margin:0}
+.v52-dimensions dl div{display:flex;align-items:baseline;gap:.5em}
+.v52-dimensions dt,.v52-dimensions p{font-size:12px;color:#647468}
+.v52-dimensions dd{margin:0;font-size:14px;font-variant-numeric:tabular-nums}
+.v52-dimensions p{margin:9px 0 0;line-height:1.5}
+
+#exterior .v52-model-picker{
+  position:sticky;
+  top:var(--showroom-picker-top,128px);
+  z-index:5;
+  background:#eaede8;
+}
+
+@media(max-width:650px){
+  body:has(.product-nav[aria-label="Mellow探索导航"]) :is(.v42-rail,.floating-contact){visibility:hidden}
+}
