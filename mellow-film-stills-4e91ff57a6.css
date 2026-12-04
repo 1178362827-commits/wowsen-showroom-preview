@@ -1,0 +1,12 @@
+.clear-set[data-clear-set="mellow"] .clear-photo-main img {
+  object-fit: cover;
+  object-position: 50% 61%;
+}
+
+.clear-set[data-clear-set="mellow"] .clear-photo-rear img {
+  object-position: 44% 53%;
+}
+
+.clear-set[data-clear-set="mellow"] .clear-photo-inside img {
+  object-position: 53% 48%;
+}
